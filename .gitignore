@@ -1,0 +1,11 @@
+# 本地构建产物与签名材料，绝不提交
+source/android/build/
+dist/
+node_modules/
+*.p12
+*.pem
+*.key
+*.jks
+*.pass
+*.idsig
+release.pass
