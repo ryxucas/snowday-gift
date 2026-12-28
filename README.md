@@ -6,6 +6,8 @@
 
 **立即游玩：[https://ryxucas.github.io/snowday-gift/](https://ryxucas.github.io/snowday-gift/)**
 
+![小笨蛋与红帽子原创角色形象对照](assets/character-reference.png)
+
 ## 怎么玩
 
 - 轻点空白处：小锤子敲下来，附近的笨蛋会抖一下。
@@ -107,7 +109,7 @@ node source/game/build.mjs --out dist/index.html
 
 ## 设计原则
 
-- 十二只普通笨蛋加一只红帽子，各有自己的表情、动作和小心思。
+- 十一只普通笨蛋加一只红帽子，总共十二只，各有自己的表情、动作和小心思。
 - 零后端、零模型 token、零第三方运行时依赖，一个 HTML 就能运行。
 - 圣诞树和礼盒一旦出现不会因其他互动消失；有人种过树后不再重复种树。
 - 动作有先后节奏，拿在手里的东西应该真的被使用，脚下一律不画阴影。
