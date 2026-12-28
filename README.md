@@ -2,11 +2,16 @@
 
 > 十二只。没有一只承认自己是。
 
+<p align="center">
+  <img src="assets/dumpling.png" width="225" alt="普通笨蛋：白色圆团身体、深色描边、点状眼睛、短线嘴、短手短脚的日常站立造型">
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="assets/red-hat.png" width="225" alt="红帽子：同样白色圆团身体，戴着一顶歪歪的红帽子，白色帽檐与圆球">
+</p>
+<p align="center">十一只普通笨蛋，和一只红帽子。</p>
+
 《一群小笨蛋》是一个原创、零依赖、纯前端的圣诞互动小礼物。十二只线条小团子住在手机里，其中一只戴着歪歪的红帽子。它们会打雪仗、堆雪人、躲在盒子里、偷吃胡萝卜鼻子，还可能在圣诞节悄悄种出一棵只属于这一局的圣诞树。
 
 **立即游玩：[https://ryxucas.github.io/snowday-gift/](https://ryxucas.github.io/snowday-gift/)**
-
-![小笨蛋与红帽子原创角色形象对照](assets/character-reference.png)
 
 ## 怎么玩
 
