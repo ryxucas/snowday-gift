@@ -1,0 +1,8 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="fun.snowday.universal" android:versionCode="5" android:versionName="1.4">
+  <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
+  <application android:icon="@drawable/icon" android:roundIcon="@drawable/icon" android:label="一群小笨蛋" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:allowBackup="false" android:usesCleartextTraffic="false">
+    <activity android:name=".Gift" android:configChanges="orientation|screenSize|smallestScreenSize|keyboardHidden" android:exported="true">
+      <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+    </activity>
+  </application>
+</manifest>
