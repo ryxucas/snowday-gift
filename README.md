@@ -25,7 +25,7 @@
 | --- | --- |
 | [在线游玩](https://ryxucas.github.io/snowday-gift/) | 手机和电脑浏览器直接打开，无需安装 |
 | [通用版图文攻略 PDF](guides/snowday-guide-universal.pdf) | 13 页看图清单，96 张关键图、每个现象一句白话 |
-| [通用版互动图鉴 HTML](guides/snowday-guide-universal.html) | 可离线打开、逐项打勾、筛选未发现内容 |
+| [通用版互动图鉴 HTML](https://ryxucas.github.io/snowday-gift/guides/snowday-guide-universal.html) | 可直接在线打开，也可下载后离线打勾、筛选未发现内容 |
 | [通用版安卓 APK](downloads/snowday-universal.apk) | Android 8.0 及以上；网页版则无需安装 |
 
 iPhone 可直接打开在线链接；在 Safari 中还能通过分享菜单“添加到主屏幕”。微信内如果无法直接切换 Safari，可以复制链接到 Safari 打开。攻略 HTML 下载后如系统只显示源码，可以先解压/保存为 `.html` 再用浏览器打开；PDF 最适合直接阅读。
